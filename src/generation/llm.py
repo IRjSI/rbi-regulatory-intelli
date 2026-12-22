@@ -1,5 +1,9 @@
 import os
+import json
+
 from groq import Groq
+from src.generation.schemas import RegulatoryAnswer
+
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -54,4 +58,6 @@ def generate_answer(query, context):
         temperature=0.2
     )
 
-    return response.choices[0].message.content
+    output = response.choices[0].message.content
+
+    return RegulatoryAnswer.model_validate_json(output)

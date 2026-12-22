@@ -9,4 +9,4 @@ context = get_clause_context(results)
 
 answer = generate_answer(query, context)
 
-print(answer)
+print(answer.model_dump_json(indent=2))
