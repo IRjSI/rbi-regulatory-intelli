@@ -1,1 +1,7 @@
 pymupdf
+sentence-transformers
+pinecone
+python-dotenv
+rank-bm25
+groq
+pydantic

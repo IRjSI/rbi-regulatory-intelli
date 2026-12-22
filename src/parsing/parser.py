@@ -1,60 +1,65 @@
 import re
 import json
 
-patterns = {
-    "chapter": re.compile(r"^Chapter\s+[IVXLCDM]+:"),
-    "section": re.compile(r"^\d+\.\s+[A-Z]"),
-    "subclause": re.compile(r"^\(\d+\)"),
-    "item": re.compile(r"^\([a-z]\)"),
-}
+chapter_pattern = re.compile(
+    r"^Chapter\s+[IVXLCDM]+:"
+)
 
+section_pattern = re.compile(
+    r"^(\d+)\.\s+(.+)"
+)
 
 clauses = []
+current_chapter = None
 current_clause = None
 
 with open("data/processed/pages.json", "r", encoding="utf-8") as f:
-    doc = json.load(f)
+    pages = json.load(f)
 
+def save_clause():
+    if current_clause is not None:
+        current_clause["text"] = current_clause["text"].strip()
+        clauses.append(current_clause)
 
-for page in doc:
+for page in pages:
     for line in page["text"].splitlines():
-        clean_line = line.strip()
-        if not clean_line:
+        line = line.strip()
+
+        if not line:
             continue
 
-        # 1. Detect heading / clause
-        matched_type = None
-        for label, pattern in patterns.items():
-            if pattern.match(clean_line):
-                matched_type = label
-                break
+        # Detect chapter
+        if chapter_pattern.match(line):
+            save_clause()
+            current_chapter = line
+            current_clause = None
+            continue
 
-        # 2. If a new clause starts:
-        if matched_type:
-            # Save the previous clause (if one exists)
-            if current_clause is not None:
-                clauses.append(current_clause)
+        # Detect numbered section
+        match = section_pattern.match(line)
 
-            # Initialize a new clause
+        if match:
+            save_clause()
+
+            clause_no = match.group(1)
+            heading = match.group(2)
+
             current_clause = {
+                "chunk_id": f"RBI_DL_2025_{len(clauses) + 1:04d}",
                 "document_id": "RBI_DL_2025",
-                "type": matched_type,
-                "heading": clean_line,
+                "chapter": current_chapter,
+                "clause_no": clause_no,
+                "heading": heading,
                 "page_start": page["page_number"],
-                "text": clean_line,
+                "text": line
             }
 
-        # 3. Otherwise:
         elif current_clause is not None:
-            # Append line to current_clause["text"]
-            current_clause["text"] += " " + clean_line
+            current_clause["text"] += " " + line
 
-# Don't forget to save the very last clause after the loop finishes!
-if current_clause is not None:
-    clauses.append(current_clause)
+save_clause()
 
-# Optional: Save the result to a new JSON file
-with open("data/processed/clauses.json", "w", encoding="utf-8") as out_f:
-    json.dump(clauses, out_f, indent=2, ensure_ascii=False)
+with open("data/processed/clauses.json", "w", encoding="utf-8") as f:
+    json.dump(clauses, f, indent=2, ensure_ascii=False)
 
 print(f"Extracted {len(clauses)} clauses.")
