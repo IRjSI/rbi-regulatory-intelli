@@ -31,7 +31,7 @@ def generate_answer(query, context):
         model=MODEL,
         messages=[{
             "role": "system",
-            "content": """
+            "content": f"""
                 You are an RBI regulatory research assistant.
 
                 Answer the user's question using ONLY the
@@ -44,6 +44,7 @@ def generate_answer(query, context):
                    supporting each important claim.
                 4. Distinguish explicit requirements from
                    your interpretation.
+                5. Return valid JSON matching this schema: {RegulatoryAnswer.model_json_schema()}
             """
         }, {
             "role": "user",
@@ -55,6 +56,7 @@ def generate_answer(query, context):
                 {context_text}
             """
         }],
+        response_format={"type": "json_object"},
         temperature=0.2
     )
 

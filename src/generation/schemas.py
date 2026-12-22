@@ -10,7 +10,7 @@ class Citation(BaseModel):
 
 
 class RegulatoryRequirement(BaseModel):
-    requirements: str
+    requirement: str
     citations: List[Citation]
 
 
