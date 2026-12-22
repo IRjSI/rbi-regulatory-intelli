@@ -1,0 +1,21 @@
+[
+  {
+    "question": "What due diligence must an RE perform before engaging an LSP?",
+    "expected_points": [
+      "Assess technical capabilities",
+      "Assess data privacy policies and storage systems",
+      "Assess fairness in borrower conduct",
+      "Assess past conduct records",
+      "Assess regulatory compliance capability"
+    ]
+  },
+  {
+    "question": "What information must an RE collect to assess borrower creditworthiness?",
+    "expected_points": [
+      "Age",
+      "Occupation",
+      "Income details",
+      "Information relating to the borrower's economic profile"
+    ]
+  }
+]

@@ -1,0 +1,281 @@
+[
+  {
+    "question": "From when do the multi-lender LSP requirements and the DLA reporting requirements take effect?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0023"
+    ]
+  },
+  {
+    "question": "Which categories of entities are covered as Regulated Entities under the digital lending directions?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0024"
+    ]
+  },
+  {
+    "question": "How is a Lending Service Provider defined, and which lending functions can it perform?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0025"
+    ]
+  },
+  {
+    "question": "What qualifies as a Default Loss Guarantee, including implicit guarantees?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0025"
+    ]
+  },
+  {
+    "question": "What must the contract between an RE and an LSP define?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0026"
+    ]
+  },
+  {
+    "question": "How should an RE monitor an LSP's conduct and the loan portfolios it helps originate?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0026"
+    ]
+  },
+  {
+    "question": "Does outsourcing to an LSP reduce the RE's liability for the LSP's actions?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0026"
+    ]
+  },
+  {
+    "question": "What must an LSP show a borrower when it has arrangements with multiple lenders?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0027"
+    ]
+  },
+  {
+    "question": "Can an LSP promote one lender's loan offer over another, and is ranking offers allowed?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0027"
+    ]
+  },
+  {
+    "question": "Can an RE increase a borrower's credit limit automatically?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0028"
+    ]
+  },
+  {
+    "question": "Which documents must automatically reach the borrower after the loan contract is executed?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0029"
+    ]
+  },
+  {
+    "question": "What details must an RE publish on its website about digital lending?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0029"
+    ]
+  },
+  {
+    "question": "What must an RE tell a borrower before a recovery agent makes contact?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0029"
+    ]
+  },
+  {
+    "question": "Can a loan be disbursed into an LSP's account?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0030"
+    ]
+  },
+  {
+    "question": "Who pays the LSP's fees, and can they be collected from the borrower?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0030"
+    ]
+  },
+  {
+    "question": "How must cash recovered from a delinquent borrower be treated?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0030"
+    ]
+  },
+  {
+    "question": "What is the minimum cooling-off period, and who decides its length?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0031"
+    ]
+  },
+  {
+    "question": "What charges can apply if a borrower exits a loan during the cooling-off period?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0031"
+    ]
+  },
+  {
+    "question": "Who must appoint a nodal grievance redressal officer, and where must their details appear?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0032"
+    ]
+  },
+  {
+    "question": "When can a borrower escalate a digital lending complaint to the RBI Ombudsman?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0032"
+    ]
+  },
+  {
+    "question": "Which mobile phone resources are DLAs barred from accessing?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0033"
+    ]
+  },
+  {
+    "question": "What control must a borrower have over consent and stored personal data?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0033"
+    ]
+  },
+  {
+    "question": "What borrower data may an LSP store?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0034"
+    ]
+  },
+  {
+    "question": "Can borrower data be processed outside India, and what must happen afterwards?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0034"
+    ]
+  },
+  {
+    "question": "Under what conditions can biometric data be collected or stored?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0034"
+    ]
+  },
+  {
+    "question": "What must the privacy policy of an RE and its LSP disclose?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0035"
+    ]
+  },
+  {
+    "question": "What technology and cybersecurity standards apply to REs and LSPs?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0036"
+    ]
+  },
+  {
+    "question": "Must short-term or deferred payment credit be reported to Credit Information Companies?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0037"
+    ]
+  },
+  {
+    "question": "What must an RE report to RBI about its DLAs, and on which portal?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0038"
+    ]
+  },
+  {
+    "question": "What must the Chief Compliance Officer certify about the DLAs reported to RBI?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0038"
+    ]
+  },
+  {
+    "question": "Which entities are eligible to provide a DLG to an RE?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0039"
+    ]
+  },
+  {
+    "question": "What must the Board-approved policy on DLG arrangements contain?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0040"
+    ]
+  },
+  {
+    "question": "What declaration must an RE obtain before entering into or renewing a DLG arrangement?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0040"
+    ]
+  },
+  {
+    "question": "For which credit products and loans are DLG arrangements prohibited?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0041"
+    ]
+  },
+  {
+    "question": "What terms must the DLG contract include?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0042"
+    ]
+  },
+  {
+    "question": "In what forms can an RE accept a DLG?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0043"
+    ]
+  },
+  {
+    "question": "What is the maximum DLG cover allowed on a loan portfolio?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0044"
+    ]
+  },
+  {
+    "question": "Who is responsible for NPA classification when a portfolio has DLG cover?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0045"
+    ]
+  },
+  {
+    "question": "Can an invoked DLG amount be reinstated through later recoveries?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0045"
+    ]
+  },
+  {
+    "question": "How does an RE that provides a DLG treat it for capital purposes?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0046"
+    ]
+  },
+  {
+    "question": "By when must an RE invoke a DLG, and how long must the agreement remain in force?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0047"
+    ]
+  },
+  {
+    "question": "What must LSPs with DLG arrangements publish, and how often?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0048"
+    ]
+  },
+  {
+    "question": "Which guarantee schemes fall outside the definition of DLG?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0049"
+    ]
+  },
+  {
+    "question": "Do these Directions apply to EMI programmes on credit cards and debit cards?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0050"
+    ]
+  },
+  {
+    "question": "An LSP offers a DLG to an RE. What eligibility and due diligence conditions apply?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0039",
+      "RBI_DL_2025_0040"
+    ]
+  },
+  {
+    "question": "What grievance and website disclosures must a borrower be able to find on a lending app?",
+    "relevant_clauses": [
+      "RBI_DL_2025_0029",
+      "RBI_DL_2025_0032",
+      "RBI_DL_2025_0038"
+    ]
+  }
+]
