@@ -40,7 +40,9 @@ for i, clause in enumerate(clauses):
             "document_id": clause["document_id"],
             "chapter": clause["chapter"],
             "clause_no": clause["clause_no"],
-            "text": clause["text"]
+            "text": clause["text"],
+            "doc_type": "master_direction",
+            "status": "current"
         }
     })
 

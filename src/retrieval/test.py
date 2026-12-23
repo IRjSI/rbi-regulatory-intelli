@@ -1,3 +1,4 @@
+# calculate hit_rate and recall at k
 
 import json
 
