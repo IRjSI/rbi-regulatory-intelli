@@ -26,10 +26,18 @@ for item in dataset:
 
     validation = validate_citations(answer, context)
 
-    coverage = answer_coverage(
+    coverage_result = answer_coverage(
+        query,
         answer,
-        item["expected_points"]
+        item["expected_points"],
+        context
     )
+
+    coverage = coverage_result["coverage"]
+
+    print("Coverage details:")
+    for point in coverage_result["details"]:
+        print(point)
 
     # ---- checking why low quality for answer coverage ----
     print("\n--- RETRIEVED CONTEXT ---")
@@ -40,6 +48,9 @@ for item in dataset:
             f"\nHeading: {item['heading']}"
             f"\nText: {item['text'][:1000]}"
         )
+
+    # the problem maybe the verbatim check, we should check the essence of the points not the points themselves
+    # use LLM in answer_coverage() too?
 
 
     print("\n--- GENERATED ANSWER ---")

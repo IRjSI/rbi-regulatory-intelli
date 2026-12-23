@@ -1,21 +1,232 @@
 [
   {
-    "question": "What due diligence must an RE perform before engaging an LSP?",
+    "question": "What must the contract between an RE and an LSP define?",
     "expected_points": [
-      "Assess technical capabilities",
-      "Assess data privacy policies and storage systems",
-      "Assess fairness in borrower conduct",
-      "Assess past conduct records",
-      "Assess regulatory compliance capability"
+      "Roles of each party",
+      "Rights of each party",
+      "Obligations of each party"
     ]
   },
   {
-    "question": "What information must an RE collect to assess borrower creditworthiness?",
+    "question": "How must an RE oversee an LSP after entering into an agreement?",
     "expected_points": [
-      "Age",
-      "Occupation",
-      "Income details",
-      "Information relating to the borrower's economic profile"
+      "Periodically review LSP conduct against the contract",
+      "Take appropriate action on any deviation",
+      "Lay down monitoring mechanisms in policy for LSP-originated loan portfolios"
+    ]
+  },
+  {
+    "question": "What information must the digital view of loan offers from multiple lenders contain?",
+    "expected_points": [
+      "Name of each RE making an offer",
+      "Loan amount and tenor",
+      "APR",
+      "Monthly repayment obligation",
+      "Penal charges, if applicable",
+      "Link to each RE's KFS",
+      "Names of unmatched lenders"
+    ]
+  },
+  {
+    "question": "What conditions apply to how an LSP matches and presents loan offers?",
+    "expected_points": [
+      "Consistent approach for similarly placed borrowers and products",
+      "Matching mechanism and changes to it are documented",
+      "Content is unbiased and objective",
+      "No direct or indirect promotion of a particular RE's product",
+      "No dark or deceptive patterns",
+      "Ranking on a publicly pre-disclosed metric is permitted"
+    ]
+  },
+  {
+    "question": "When can an RE increase a borrower's credit limit?",
+    "expected_points": [
+      "No automatic increase",
+      "Explicit request from the borrower",
+      "Request is evaluated",
+      "Request is kept on record"
+    ]
+  },
+  {
+    "question": "Which details must an RE publish on its website about digital lending?",
+    "expected_points": [
+      "Its digital lending products and DLAs",
+      "LSPs, their DLAs and the activities they are engaged for",
+      "Customer care and internal grievance redressal details",
+      "Links to RBI's CMS and Sachet portals",
+      "Privacy policies and other required details"
+    ]
+  },
+  {
+    "question": "What must a borrower be told before a recovery agent makes contact?",
+    "expected_points": [
+      "Particulars of the authorised recovery agent",
+      "Sent by email or SMS",
+      "Sent before the agent contacts the borrower",
+      "Also applies when the agent is changed"
+    ]
+  },
+  {
+    "question": "Into which account must a loan be disbursed, and what are the exceptions?",
+    "expected_points": [
+      "Borrower's bank account by default",
+      "Exception for statutory or regulatory mandates",
+      "Exception for flows between REs in co-lending",
+      "Exception for specific end use, paid directly to the end-beneficiary",
+      "No disbursal to third-party or LSP accounts except as the Directions provide"
+    ]
+  },
+  {
+    "question": "How must loan repayments and LSP fees be handled?",
+    "expected_points": [
+      "Borrower repays directly into the RE's bank account",
+      "No pass-through or pool account of any third party",
+      "No third-party control over fund flow between borrower and RE",
+      "RE pays LSP fees directly",
+      "LSP does not charge or collect fees from the borrower"
+    ]
+  },
+  {
+    "question": "What rights does a borrower have during the cooling-off period?",
+    "expected_points": [
+      "Explicit option to exit the digital loan",
+      "Repay principal and proportionate APR",
+      "No penalty",
+      "Period set by the RE's Board, at least one day",
+      "RE may retain a reasonable one-time processing fee if disclosed upfront in the KFS"
+    ]
+  },
+  {
+    "question": "When can a borrower take a complaint to the RBI's grievance mechanism?",
+    "expected_points": [
+      "Complaint rejected wholly or partly by the RE",
+      "Borrower not satisfied with the reply",
+      "No reply within 30 days of the RE receiving the complaint",
+      "Lodged on the CMS portal under RB-IOS or sent physically to the Centralised Receipt and Processing Centre"
+    ]
+  },
+  {
+    "question": "What restrictions apply to data collection by DLAs?",
+    "expected_points": [
+      "Collection is need-based",
+      "Prior explicit borrower consent with audit trail",
+      "No access to files and media, contact list, call logs or telephony functions",
+      "One-time access to camera, microphone, location or other necessary facility only for onboarding or KYC, with explicit consent"
+    ]
+  },
+  {
+    "question": "What consent choices must a borrower be given over personal data?",
+    "expected_points": [
+      "Give or deny consent for specific data",
+      "Restrict disclosure to third parties",
+      "Decide on data retention",
+      "Revoke consent already granted",
+      "Require the RE or LSP to delete or forget data"
+    ]
+  },
+  {
+    "question": "What are the rules on an LSP storing borrower data?",
+    "expected_points": [
+      "Only basic minimal data such as name, address and contact details",
+      "Limited to what the RE-LSP agreement requires",
+      "RE remains responsible for data privacy and security",
+      "No biometric data unless allowed by statute"
+    ]
+  },
+  {
+    "question": "What are the data localisation requirements?",
+    "expected_points": [
+      "All data stored only on servers in India",
+      "Data processed outside India is deleted from foreign servers",
+      "Data is brought back to India within 24 hours of processing"
+    ]
+  },
+  {
+    "question": "What must an RE report to RBI about its DLAs?",
+    "expected_points": [
+      "All DLAs, own or of LSPs, exclusive or platform participant",
+      "Filed on the CIMS portal in the Annex I format",
+      "Updated when DLAs are added or discontinued",
+      "Certified by the Chief Compliance Officer or a Board-designated official"
+    ]
+  },
+  {
+    "question": "Who is eligible to provide a DLG?",
+    "expected_points": [
+      "An LSP or another RE engaged as an LSP",
+      "An LSP providing DLG must be a company incorporated under the Companies Act, 2013"
+    ]
+  },
+  {
+    "question": "What must an RE's DLG policy include?",
+    "expected_points": [
+      "Board approval before any DLG arrangement",
+      "Eligibility criteria for DLG providers",
+      "Nature and extent of DLG cover",
+      "Monitoring and review process",
+      "Details of fees payable to or received by the provider"
+    ]
+  },
+  {
+    "question": "What must a DLG provider's declaration contain?",
+    "expected_points": [
+      "Certification by the provider's statutory auditor",
+      "Aggregate DLG amount outstanding",
+      "Number of REs and respective number of portfolios",
+      "Past default rates on similar portfolios"
+    ]
+  },
+  {
+    "question": "Where are DLG arrangements not permitted?",
+    "expected_points": [
+      "Revolving credit facilities offered through digital lending",
+      "Credit cards",
+      "Loans covered by specified credit guarantee schemes",
+      "Loans facilitated on an NBFC-P2P platform"
+    ]
+  },
+  {
+    "question": "In what forms may an RE accept a DLG?",
+    "expected_points": [
+      "Cash deposited with the RE",
+      "Fixed deposit with a Scheduled Commercial Bank, lien marked to the RE",
+      "Bank guarantee in favour of the RE"
+    ]
+  },
+  {
+    "question": "What limits apply to the amount of DLG cover?",
+    "expected_points": [
+      "Maximum five per cent of the amount disbursed from the portfolio",
+      "Implicit guarantees capped at the equivalent of five per cent",
+      "Portfolio is identifiable and measurable sanctioned loans",
+      "Portfolio stays fixed, not dynamic"
+    ]
+  },
+  {
+    "question": "How does DLG cover affect NPA recognition and borrower liability?",
+    "expected_points": [
+      "RE remains responsible for NPA recognition and provisioning",
+      "Invoked DLG is not set off against individual loans",
+      "Borrower liability is unaffected",
+      "Recoveries may be shared with the provider per contract",
+      "Invoked amount is not reinstated"
+    ]
+  },
+  {
+    "question": "What are the rules on DLG invocation and tenor?",
+    "expected_points": [
+      "Invoke within a maximum overdue period of 120 days unless dues are paid earlier",
+      "Agreement lasts at least as long as the longest loan tenor in the portfolio"
+    ]
+  },
+  {
+    "question": "What disclosures are required from LSPs with DLG arrangements?",
+    "expected_points": [
+      "Published on the LSP's website",
+      "Total number of portfolios with DLG",
+      "Amount of each portfolio",
+      "Updated monthly, within seven working days of month end",
+      "Naming the RE is optional"
     ]
   }
 ]
