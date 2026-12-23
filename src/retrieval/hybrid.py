@@ -19,11 +19,11 @@ def reciprocal_rank_fusion(rankings, k=60):
     )
 
 
-def hybrid_search(query, top_k=5):
+def hybrid_search(query, top_k=5, filters=None):
 
     # get 20 from each
-    bm25_results = retrieve_bm25(query, 20)
-    dense_results = retrieve_dense(query, 20)
+    bm25_results = retrieve_bm25(query, top_k=20, filters=filters)
+    dense_results = retrieve_dense(query, top_k=20, filters=filters)
 
     fused = reciprocal_rank_fusion(
         [bm25_results, dense_results]

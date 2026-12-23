@@ -18,7 +18,7 @@ def retrieve_bm25(query, top_k=5, filters=None):
 
     filtered_clauses = clauses
 
-    if filter:
+    if filters:
         for field, condition in filter.items():
             if "$eq" in condition:
                 filtered_clauses = [
