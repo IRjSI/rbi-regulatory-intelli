@@ -11,18 +11,23 @@ index = pc.Index("rbi-regulations")
 model = SentenceTransformer("BAAI/bge-small-en-v1.5")
 
 
-def retrieve_dense(query, top_k=5):
+def retrieve_dense(query, top_k=5, filters=None):
 
     query_embedding = model.encode(
         query,
         normalize_embeddings=True
     ).tolist()
 
-    results = index.query(
-        vector=query_embedding,
-        top_k=top_k,
-        include_metadata=True
-    )
+    query_params = {
+        "vector": query_embedding,
+        "top_k": top_k,
+        "include_metadata": True
+    }
+
+    if filters:
+        query_params["filter"] = filters
+
+    results = index.query(**query_params)
 
     dense_ranking = [match["id"] for match in results["matches"]]
 
