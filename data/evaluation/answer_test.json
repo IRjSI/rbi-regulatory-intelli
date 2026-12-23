@@ -1,6 +1,10 @@
+
 [
   {
+    "question_id": "Q001",
+    "document_id": "RBI_DL_2025",
     "question": "What must the contract between an RE and an LSP define?",
+    "relevant_clause_numbers": ["5"],
     "expected_points": [
       "Roles of each party",
       "Rights of each party",
@@ -8,7 +12,10 @@
     ]
   },
   {
+    "question_id": "Q002",
+    "document_id": "RBI_DL_2025",
     "question": "How must an RE oversee an LSP after entering into an agreement?",
+    "relevant_clause_numbers": ["5"],
     "expected_points": [
       "Periodically review LSP conduct against the contract",
       "Take appropriate action on any deviation",
@@ -16,7 +23,10 @@
     ]
   },
   {
+    "question_id": "Q003",
+    "document_id": "RBI_DL_2025",
     "question": "What information must the digital view of loan offers from multiple lenders contain?",
+    "relevant_clause_numbers": ["6"],
     "expected_points": [
       "Name of each RE making an offer",
       "Loan amount and tenor",
@@ -28,7 +38,10 @@
     ]
   },
   {
+    "question_id": "Q004",
+    "document_id": "RBI_DL_2025",
     "question": "What conditions apply to how an LSP matches and presents loan offers?",
+    "relevant_clause_numbers": ["6"],
     "expected_points": [
       "Consistent approach for similarly placed borrowers and products",
       "Matching mechanism and changes to it are documented",
@@ -39,7 +52,10 @@
     ]
   },
   {
+    "question_id": "Q005",
+    "document_id": "RBI_DL_2025",
     "question": "When can an RE increase a borrower's credit limit?",
+    "relevant_clause_numbers": ["7"],
     "expected_points": [
       "No automatic increase",
       "Explicit request from the borrower",
@@ -48,7 +64,10 @@
     ]
   },
   {
+    "question_id": "Q006",
+    "document_id": "RBI_DL_2025",
     "question": "Which details must an RE publish on its website about digital lending?",
+    "relevant_clause_numbers": ["8"],
     "expected_points": [
       "Its digital lending products and DLAs",
       "LSPs, their DLAs and the activities they are engaged for",
@@ -58,7 +77,10 @@
     ]
   },
   {
+    "question_id": "Q007",
+    "document_id": "RBI_DL_2025",
     "question": "What must a borrower be told before a recovery agent makes contact?",
+    "relevant_clause_numbers": ["8"],
     "expected_points": [
       "Particulars of the authorised recovery agent",
       "Sent by email or SMS",
@@ -67,7 +89,10 @@
     ]
   },
   {
+    "question_id": "Q008",
+    "document_id": "RBI_DL_2025",
     "question": "Into which account must a loan be disbursed, and what are the exceptions?",
+    "relevant_clause_numbers": ["9"],
     "expected_points": [
       "Borrower's bank account by default",
       "Exception for statutory or regulatory mandates",
@@ -77,7 +102,10 @@
     ]
   },
   {
+    "question_id": "Q009",
+    "document_id": "RBI_DL_2025",
     "question": "How must loan repayments and LSP fees be handled?",
+    "relevant_clause_numbers": ["9"],
     "expected_points": [
       "Borrower repays directly into the RE's bank account",
       "No pass-through or pool account of any third party",
@@ -87,7 +115,10 @@
     ]
   },
   {
+    "question_id": "Q010",
+    "document_id": "RBI_DL_2025",
     "question": "What rights does a borrower have during the cooling-off period?",
+    "relevant_clause_numbers": ["10"],
     "expected_points": [
       "Explicit option to exit the digital loan",
       "Repay principal and proportionate APR",
@@ -97,7 +128,10 @@
     ]
   },
   {
+    "question_id": "Q011",
+    "document_id": "RBI_DL_2025",
     "question": "When can a borrower take a complaint to the RBI's grievance mechanism?",
+    "relevant_clause_numbers": ["11"],
     "expected_points": [
       "Complaint rejected wholly or partly by the RE",
       "Borrower not satisfied with the reply",
@@ -106,7 +140,10 @@
     ]
   },
   {
+    "question_id": "Q012",
+    "document_id": "RBI_DL_2025",
     "question": "What restrictions apply to data collection by DLAs?",
+    "relevant_clause_numbers": ["12"],
     "expected_points": [
       "Collection is need-based",
       "Prior explicit borrower consent with audit trail",
@@ -115,7 +152,10 @@
     ]
   },
   {
+    "question_id": "Q013",
+    "document_id": "RBI_DL_2025",
     "question": "What consent choices must a borrower be given over personal data?",
+    "relevant_clause_numbers": ["12"],
     "expected_points": [
       "Give or deny consent for specific data",
       "Restrict disclosure to third parties",
@@ -125,7 +165,10 @@
     ]
   },
   {
+    "question_id": "Q014",
+    "document_id": "RBI_DL_2025",
     "question": "What are the rules on an LSP storing borrower data?",
+    "relevant_clause_numbers": ["13"],
     "expected_points": [
       "Only basic minimal data such as name, address and contact details",
       "Limited to what the RE-LSP agreement requires",
@@ -134,7 +177,10 @@
     ]
   },
   {
+    "question_id": "Q015",
+    "document_id": "RBI_DL_2025",
     "question": "What are the data localisation requirements?",
+    "relevant_clause_numbers": ["13"],
     "expected_points": [
       "All data stored only on servers in India",
       "Data processed outside India is deleted from foreign servers",
@@ -142,7 +188,10 @@
     ]
   },
   {
+    "question_id": "Q016",
+    "document_id": "RBI_DL_2025",
     "question": "What must an RE report to RBI about its DLAs?",
+    "relevant_clause_numbers": ["17"],
     "expected_points": [
       "All DLAs, own or of LSPs, exclusive or platform participant",
       "Filed on the CIMS portal in the Annex I format",
@@ -151,14 +200,20 @@
     ]
   },
   {
+    "question_id": "Q017",
+    "document_id": "RBI_DL_2025",
     "question": "Who is eligible to provide a DLG?",
+    "relevant_clause_numbers": ["18"],
     "expected_points": [
       "An LSP or another RE engaged as an LSP",
       "An LSP providing DLG must be a company incorporated under the Companies Act, 2013"
     ]
   },
   {
+    "question_id": "Q018",
+    "document_id": "RBI_DL_2025",
     "question": "What must an RE's DLG policy include?",
+    "relevant_clause_numbers": ["19"],
     "expected_points": [
       "Board approval before any DLG arrangement",
       "Eligibility criteria for DLG providers",
@@ -168,7 +223,10 @@
     ]
   },
   {
+    "question_id": "Q019",
+    "document_id": "RBI_DL_2025",
     "question": "What must a DLG provider's declaration contain?",
+    "relevant_clause_numbers": ["19"],
     "expected_points": [
       "Certification by the provider's statutory auditor",
       "Aggregate DLG amount outstanding",
@@ -177,7 +235,10 @@
     ]
   },
   {
+    "question_id": "Q020",
+    "document_id": "RBI_DL_2025",
     "question": "Where are DLG arrangements not permitted?",
+    "relevant_clause_numbers": ["20"],
     "expected_points": [
       "Revolving credit facilities offered through digital lending",
       "Credit cards",
@@ -186,7 +247,10 @@
     ]
   },
   {
+    "question_id": "Q021",
+    "document_id": "RBI_DL_2025",
     "question": "In what forms may an RE accept a DLG?",
+    "relevant_clause_numbers": ["22"],
     "expected_points": [
       "Cash deposited with the RE",
       "Fixed deposit with a Scheduled Commercial Bank, lien marked to the RE",
@@ -194,7 +258,10 @@
     ]
   },
   {
+    "question_id": "Q022",
+    "document_id": "RBI_DL_2025",
     "question": "What limits apply to the amount of DLG cover?",
+    "relevant_clause_numbers": ["23"],
     "expected_points": [
       "Maximum five per cent of the amount disbursed from the portfolio",
       "Implicit guarantees capped at the equivalent of five per cent",
@@ -203,7 +270,10 @@
     ]
   },
   {
+    "question_id": "Q023",
+    "document_id": "RBI_DL_2025",
     "question": "How does DLG cover affect NPA recognition and borrower liability?",
+    "relevant_clause_numbers": ["24"],
     "expected_points": [
       "RE remains responsible for NPA recognition and provisioning",
       "Invoked DLG is not set off against individual loans",
@@ -213,14 +283,20 @@
     ]
   },
   {
+    "question_id": "Q024",
+    "document_id": "RBI_DL_2025",
     "question": "What are the rules on DLG invocation and tenor?",
+    "relevant_clause_numbers": ["26"],
     "expected_points": [
       "Invoke within a maximum overdue period of 120 days unless dues are paid earlier",
       "Agreement lasts at least as long as the longest loan tenor in the portfolio"
     ]
   },
   {
+    "question_id": "Q025",
+    "document_id": "RBI_DL_2025",
     "question": "What disclosures are required from LSPs with DLG arrangements?",
+    "relevant_clause_numbers": ["27"],
     "expected_points": [
       "Published on the LSP's website",
       "Total number of portfolios with DLG",
