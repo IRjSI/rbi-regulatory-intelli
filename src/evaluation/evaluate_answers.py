@@ -31,6 +31,20 @@ for item in dataset:
         item["expected_points"]
     )
 
+    # ---- checking why low quality for answer coverage ----
+    print("\n--- RETRIEVED CONTEXT ---")
+
+    for item in context:
+        print(
+            f"\nClause: {item['clause_no']}"
+            f"\nHeading: {item['heading']}"
+            f"\nText: {item['text'][:1000]}"
+        )
+
+
+    print("\n--- GENERATED ANSWER ---")
+    print(answer.model_dump_json(indent=2))
+
 
     coverage_scores.append(coverage)
     valid_citations.append(int(validation["is_valid"]))
