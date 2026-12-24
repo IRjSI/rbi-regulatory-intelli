@@ -1,17 +1,17 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from typing import List
 
 
 class Citation(BaseModel):
-    document_id: str
-    clause_no: str
-    subparagraph: str
-    supporting_text: str
+    document_id: str = Field(min_length=1)
+    clause_no: str = Field(min_length=1)
+    subparagraph: str = Field(min_length=1)
+    supporting_text: str = Field(min_length=1)
 
 
 class RegulatoryRequirement(BaseModel):
-    requirement: str
-    citations: List[Citation]
+    requirement: str = Field(min_length=1)
+    citations: List[Citation] = Field(min_length=1)
 
 class Interpretation(BaseModel):
     text: str

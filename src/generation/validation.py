@@ -1,3 +1,10 @@
+import re
+
+
+def normalize_text(text):
+    return re.sub(r"\s+", " ", text).strip().casefold()
+
+
 def validate_citations(answer, context):
 
     clause_lookup = {
@@ -28,15 +35,13 @@ def validate_citations(answer, context):
             errors.append(f"Invalid citation: {key}")
             continue
 
-        source_text = clause_lookup[key]
-
-        supporting_text = citation.supporting_text.strip()
+        supporting_text = normalize_text(citation.supporting_text)
 
         if not supporting_text:
             errors.append(f"Empty supporting text: {key}")
             continue
 
-        if supporting_text.lower() not in source_text.lower():
+        if supporting_text not in clause_lookup[key]:
             errors.append(
                 f"Supporting text not found in source: {key}"
             )
