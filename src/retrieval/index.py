@@ -8,10 +8,10 @@ load_dotenv()
 
 
 with open("data/processed/clauses.json", "r", encoding="utf-8") as f:
-    clauses=json.load(f)
+    clauses = json.load(f)
 
 
-pc =Pinecone(api_key=os.getenv("PINECONE_API_KEY"))
+pc = Pinecone(api_key=os.getenv("PINECONE_API_KEY"))
 
 index_name = "rbi-regulations"
 

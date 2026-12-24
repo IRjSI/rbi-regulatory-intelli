@@ -32,6 +32,7 @@ def hybrid_search(query, top_k=5, filters=None):
     # get the chunks corresponding to chunk_ids
     candidates = get_clause_context(fused)
 
+    # rerank (cross-encoder)
     reranked_result = rerank(query, candidates, top_k=top_k)
 
     return reranked_result
