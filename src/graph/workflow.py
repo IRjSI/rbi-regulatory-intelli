@@ -4,7 +4,8 @@ from src.graph.state import RAGState
 from src.graph.nodes import (
     retrieve_node,
     generate_node,
-    validate_node
+    validate_node,
+    should_retry
 )
 
 
@@ -18,7 +19,15 @@ def build_graph():
     graph.add_edge(START, "retrieve")
     graph.add_edge("retrieve", "generate")
     graph.add_edge("generate", "validate")
-    graph.add_edge("validate", END)
+
+    graph.add_conditional_edges(
+        "validate",
+        should_retry,
+        {
+            "generate": "generate",
+            "end": END
+        }
+    )
 
     return graph.compile()
 

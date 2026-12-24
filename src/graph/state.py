@@ -6,3 +6,5 @@ class RAGState(TypedDict, total=False):
     context: list[dict[str, any]]
     answer: any
     validation: dict[str, any]
+    retry_count: int
+    

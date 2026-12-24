@@ -13,7 +13,7 @@ client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 MODEL = "openai/gpt-oss-120b"
 
 
-def generate_answer(query, context):
+def generate_answer(query, context, errors=None):
 
     context_text = "\n\n".join(
         f"""

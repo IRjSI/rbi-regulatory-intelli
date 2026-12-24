@@ -13,7 +13,7 @@ def retrieve_node(state):
 
 
 def generate_node(state):
-    answer = generate_answer(query=state["question"], context=state["context"])
+    answer = generate_answer(query=state["question"], context=state["context"], errors=state.get("validation", {}).get("errors", []))
 
     return {
         "answer": answer
@@ -24,5 +24,16 @@ def validate_node(state):
     validation = validate_citations(answer=state["answer"], context=state["context"])
 
     return {
-        "validation": validation
+        "validation": validation,
+        "retry_count": state.get("retry_count", 0) + 1
     }
+
+
+def should_retry(state):
+    if state["validation"]["is_valid"]:
+        return "end"
+
+    if state["retry_count"] >= 2:
+        return "end" 
+
+    return "generate"
