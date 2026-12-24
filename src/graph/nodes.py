@@ -12,7 +12,7 @@ def retrieve_node(state):
     commencement = parent_lookup.get("RBI_DL_2025_0023")
 
     if commencement and not any(
-        item["clause_no"] == commencement["chunk_id"]
+        item["chunk_id"] == commencement["chunk_id"]
         for item in context
     ):
         context.append(commencement)

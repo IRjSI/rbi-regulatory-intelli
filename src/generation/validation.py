@@ -26,6 +26,10 @@ def validate_citations(answer, context):
 
             supporting_text = citation.supporting_text.strip()
 
+            if not supporting_text:
+                errors.append(f"Empty supporting text: {key}")
+                continue
+
             if supporting_text.lower() not in source_text.lower():
                 errors.append(
                     f"Supporting text not found in source: {key}"
