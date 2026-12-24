@@ -1,7 +1,7 @@
 from src.retrieval.child_hybrid import child_hybrid_search
 from src.generation.llm import generate_answer
 from src.generation.validation import validate_citations
-from src.retrieval.parent_context import parents
+from src.retrieval.parent_context import parent_lookup
 
 
 def retrieve_node(state):
@@ -9,7 +9,7 @@ def retrieve_node(state):
 
     context = results["context"]
 
-    commencement = parents.get("RBI_DL_2025_0023")
+    commencement = parent_lookup.get("RBI_DL_2025_0023")
 
     if commencement and not any(
         item["clause_no"] == commencement["chunk_id"]

@@ -6,3 +6,4 @@ rank-bm25
 groq
 pydantic
 langgraph
+langchain-groq
