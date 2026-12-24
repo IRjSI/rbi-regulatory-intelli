@@ -13,9 +13,12 @@ class RegulatoryRequirement(BaseModel):
     requirement: str
     citations: List[Citation]
 
+class Interpretation(BaseModel):
+    text: str
+    citations: List[Citation]
 
 class RegulatoryAnswer(BaseModel):
     answer: str
     requirements: List[RegulatoryRequirement]
-    interpretation: str
+    interpretation: Interpretation
     insufficient_context: bool

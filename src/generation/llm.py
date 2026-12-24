@@ -59,11 +59,19 @@ EXISTING_SYSTEM_PROMPT = """
     - unknown
 
     CITATIONS:
-    1. supporting_text must be copied verbatim from context.
-    2. Do not use ellipses or shorten quotations.
-    3. Each quotation must be one continuous excerpt.
-    4. Cite commencement provisions when explaining applicability.
-    5. Never fabricate a citation.
+    1. Every regulatory requirement must have at least one citation.
+    2. Every factual claim about regulatory applicability must have
+       at least one citation inside interpretation.citations.
+    3. Cite commencement provisions when explaining effective dates
+       or applicability. For example, cite Clause 2 when relying on
+       its general commencement rule or provision-specific exceptions.
+    4. supporting_text must be copied verbatim from the supplied context.
+    5. Do not use ellipses or shorten quotations.
+    6. Each quotation must be one continuous excerpt.
+    7. The document_id and clause_no must match the cited context.
+    8. Never fabricate a citation.
+    9. If sufficient supporting evidence is unavailable, state the
+       limitation and set insufficient_context to true.
 """
 
 
