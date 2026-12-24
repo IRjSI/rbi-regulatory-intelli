@@ -1,6 +1,6 @@
 from langgraph.graph import StateGraph, START, END
 
-from src.graph.state import state
+from src.graph.state import RAGState
 from src.graph.nodes import (
     retrieve_node,
     generate_node,
@@ -9,7 +9,7 @@ from src.graph.nodes import (
 
 
 def build_graph():
-    graph = StateGraph(state)
+    graph = StateGraph(RAGState)
 
     graph.add_node("retrieve", retrieve_node)
     graph.add_node("generate", generate_node)

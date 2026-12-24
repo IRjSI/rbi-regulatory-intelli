@@ -16,7 +16,7 @@ def generate_node(state):
     answer = generate_answer(query=state["question"], context=state["context"])
 
     return {
-        "answer": answer["answer"]
+        "answer": answer
     }
 
 
