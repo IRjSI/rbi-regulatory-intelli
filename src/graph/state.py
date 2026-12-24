@@ -7,4 +7,4 @@ class RAGState(TypedDict, total=False):
     answer: any
     validation: dict[str, any]
     retry_count: int
-    
+    as_of_date: str

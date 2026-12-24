@@ -1,7 +1,8 @@
 from src.graph.workflow import rag_graph
 
 result = rag_graph.invoke({
-    "question": "What due diligence must an RE perform before engaging an LSP?"
+    "question": "What requirements applied to an RE on July 1, 2025?",
+    "as_of_date": "2025-07-01"
 })
 
 print("\nANSWER:")

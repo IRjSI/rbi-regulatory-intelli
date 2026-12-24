@@ -1,19 +1,34 @@
 from src.retrieval.child_hybrid import child_hybrid_search
 from src.generation.llm import generate_answer
 from src.generation.validation import validate_citations
+from src.retrieval.parent_context import parents
 
 
 def retrieve_node(state):
     results = child_hybrid_search(query=state["question"])
 
+    context = results["context"]
+
+    commencement = parents.get("RBI_DL_2025_0023")
+
+    if commencement and not any(
+        item["clause_no"] == commencement["chunk_id"]
+        for item in context
+    ):
+        context.append(commencement)
+
     return {
         "retrieved_children": results["retrieved_children"],
-        "context": results["context"],
+        "context": context,
     }
 
 
 def generate_node(state):
-    answer = generate_answer(query=state["question"], context=state["context"], errors=state.get("validation", {}).get("errors", []))
+    answer = generate_answer(
+        query=state["question"],
+        context=state["context"],
+        as_of_date=state["as_of_date"]
+    )
 
     return {
         "answer": answer
@@ -21,7 +36,10 @@ def generate_node(state):
 
 
 def validate_node(state):
-    validation = validate_citations(answer=state["answer"], context=state["context"])
+    validation = validate_citations(
+        answer=state["answer"],
+        context=state["context"]
+    )
 
     return {
         "validation": validation,
