@@ -27,52 +27,50 @@ The system is designed to answer questions grounded in this document. It does no
 
 ## Architecture
 
-```text
-             RBI Regulatory PDF
-                     |
-                     v
-              PDF Extraction
-                     |
-                     v
-             Clause Parsing
-                     |
-                     v
-             Child Chunking
-                     |
-          +----------+----------+
-          |                     |
-          v                     v
-     Dense Embeddings       BM25 Index
-          |                     |
-          v                     v
-    Pinecone Search        Keyword Search
-          |                     |
-          +----------+----------+
-                     |
-                     v
-          Reciprocal Rank Fusion
-                     |
-                     v
-            Cross-Encoder
-              Reranking
-                     |
-                     v
-             Parent Expansion
-                     |
-                     v
-          Commencement Context
-                     |
-                     v
-           Structured LLM Output
-                     |
-                     v
-           Citation Validation
-                     |
-                     v
-             Regulatory Answer
-                     |
-                     v
-              Streamlit UI
+```mermaid
+flowchart TD
+    F1["Groq LLM Inference"] --> F2["Structured Pydantic Output"]
+    F2 --> G1{"Citation Validation<br/>Check clause references<br/>and supporting-text matches"}
+
+    G1 -- "Valid" --> H(["Citation-Validated Regulatory Response"])
+    G1 -. "Invalid: retry generation<br/>(same retrieved context, limited retries)" .-> F1
+```
+
+### Flow
+```mermaid
+flowchart TD
+    A["RBI Regulatory PDF"]
+    B["PDF Extraction"]
+    C["Clause Parsing"]
+    D["Child Chunking"]
+
+    E["Dense Embeddings"]
+    F["BM25 Index"]
+
+    G["Pinecone Search"]
+    H["Keyword Search"]
+
+    I["Reciprocal Rank Fusion (RRF)"]
+    J["Cross-Encoder Reranking"]
+    K["Parent Expansion"]
+    L["Commencement Context"]
+    M["Structured LLM Output"]
+    N["Citation Validation"]
+    O["Regulatory Answer"]
+    P["Streamlit UI"]
+
+    A --> B --> C --> D
+
+    D --> E
+    D --> F
+
+    E --> G
+    F --> H
+
+    G --> I
+    H --> I
+
+    I --> J --> K --> L --> M --> N --> O --> P
 ```
 
 ## Retrieval Pipeline
@@ -191,23 +189,55 @@ An LLM-based evaluator is used for semantic coverage, while citation validity is
 ## Project Structure
 
 ```text
-.
+rbi-regulatory-intelli/
+├── app.py
 ├── data/
-│   ├── raw/
+│   ├── evaluation/
+│   │   ├── answer_test.json
+│   │   └── retrieval_test.json
 │   ├── processed/
-│   └── evaluation/
-│
+│   │   ├── child_chunks.json
+│   │   ├── child_embeddings.npy
+│   │   ├── clauses.json
+│   │   ├── document_registry.json
+│   │   ├── embeddings.npy
+│   │   └── pages.json
+│   └── raw/
+│       └── RBI_digital_lending_direction_2025.PDF
 ├── src/
 │   ├── evaluation/
+│   │   ├── answer_metrics.py
+│   │   ├── evaluate_answers.py
+│   │   ├── schemas.py
+│   │   └── __init__.py
 │   ├── generation/
+│   │   ├── llm.py
+│   │   ├── schemas.py
+│   │   ├── validation.py
+│   │   └── __init__.py
 │   ├── graph/
+│   │   ├── nodes.py
+│   │   ├── state.py
+│   │   ├── test_graph.py
+│   │   └── workflow.py
 │   ├── ingestion/
+│   │   ├── child_chunker.py
+│   │   ├── child_index.py
+│   │   ├── embed_children.py
+│   │   ├── extract.py
+│   │   └── __init__.py
 │   ├── parsing/
+│   │   ├── parser.py
+│   │   └── __init__.py
 │   └── retrieval/
-│
-├── app.py
-├── requirements.txt
-└── README.md
+│       ├── child_bm25.py
+│       ├── child_hybrid.py
+│       ├── child_search.py
+│       ├── parent_context.py
+│       ├── reranker.py
+│       └── __init__.py
+├── README.md
+└── requirements.txt
 ```
 
 ## Setup
