@@ -25,7 +25,7 @@ def answer_coverage(question, answer, expected_points, context):
         "retrieved_context": [
             {
                 "clause_no": item["clause_no"],
-                "text": item["text"]
+                "text": item["text"][:2500]
             }
             for item in context
         ]
@@ -62,16 +62,21 @@ def answer_coverage(question, answer, expected_points, context):
         temperature=0
     )
 
-    result = json.loads(response.choices[0].message.content)
+    result = EvaluationResult.model_validate_json(
+        response.choices[0].message.content
+    )
 
     covered = sum(
-        item['covered'] and item['supported_by_context']
-        for item in result["results"]
+        item.covered and item.supported_by_context
+        for item in result.results
     )
 
     total = len(expected_points)
 
     return {
         "coverage": covered / total if total else 0.0,
-        "details": result["results"]
+        "details": [
+            item.model_dump()
+            for item in result.results
+        ]
     }
