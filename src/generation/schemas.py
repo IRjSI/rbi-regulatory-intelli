@@ -18,7 +18,7 @@ class Interpretation(BaseModel):
     citations: List[Citation]
 
 class RegulatoryAnswer(BaseModel):
-    answer: str
+    answer: str = Field(min_length=1)
     requirements: List[RegulatoryRequirement]
     interpretation: Interpretation
     insufficient_context: bool

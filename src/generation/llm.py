@@ -13,7 +13,7 @@ llm = ChatGroq(
     model="openai/gpt-oss-120b",
     api_key=os.getenv("GROQ_API_KEY"),
     temperature=0,
-    max_tokens=2048
+    max_tokens=3000
 )
 
 structured_llm = llm.with_structured_output(

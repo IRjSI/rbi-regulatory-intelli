@@ -11,7 +11,7 @@ def validate_citations(answer, context):
         (
             item["document_id"],
             str(item["clause_no"])
-        ): item["text"]
+        ): normalize_text(item["text"])
         for item in context
     }
 
@@ -36,6 +36,12 @@ def validate_citations(answer, context):
             continue
 
         supporting_text = normalize_text(citation.supporting_text)
+
+        if supporting_text not in clause_lookup[key]:
+            print("\n--- CITATION MISMATCH ---")
+            print("CLAUSE:", key)
+            print("SUPPORTING TEXT:", repr(supporting_text))
+            print("SOURCE TEXT:", repr(clause_lookup[key][:1500]))
 
         if not supporting_text:
             errors.append(f"Empty supporting text: {key}")
