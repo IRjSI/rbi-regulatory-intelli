@@ -50,6 +50,11 @@ def child_hybrid_search(query, top_k=5, filters=None):
         if child_id in child_lookup
     ]
 
+    print(
+        query,
+        [candidate["child_id"] for candidate in candidates]
+    )
+
     reranked = rerank(query, candidates, top_k=top_k)
 
     parents = expand_to_parents(reranked)

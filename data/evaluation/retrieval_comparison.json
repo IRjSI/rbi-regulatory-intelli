@@ -1,0 +1,2381 @@
+{
+  "dense": {
+    "hit_rate_at_5": 0.9347826086956522,
+    "recall_at_5": 0.9347826086956522,
+    "precision_at_5": 0.20000000000000007,
+    "mrr_at_5": 0.8840579710144929,
+    "per_query": [
+      {
+        "question": "From when do the multi-lender LSP requirements and the DLA reporting requirements take effect?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0023"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "Which categories of entities are covered as Regulated Entities under the digital lending directions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0024"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "How is a Lending Service Provider defined, and which lending functions can it perform?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What qualifies as a Default Loss Guarantee, including implicit guarantees?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0043"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the contract between an RE and an LSP define?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How should an RE monitor an LSP's conduct and the loan portfolios it helps originate?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Does outsourcing to an LSP reduce the RE's liability for the LSP's actions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an LSP show a borrower when it has arrangements with multiple lenders?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an LSP promote one lender's loan offer over another, and is ranking offers allowed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an RE increase a borrower's credit limit automatically?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0028"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which documents must automatically reach the borrower after the loan contract is executed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What details must an RE publish on its website about digital lending?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE tell a borrower before a recovery agent makes contact?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can a loan be disbursed into an LSP's account?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who pays the LSP's fees, and can they be collected from the borrower?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0025"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How must cash recovered from a delinquent borrower be treated?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the minimum cooling-off period, and who decides its length?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What charges can apply if a borrower exits a loan during the cooling-off period?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who must appoint a nodal grievance redressal officer, and where must their details appear?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "When can a borrower escalate a digital lending complaint to the RBI Ombudsman?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0023",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which mobile phone resources are DLAs barred from accessing?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What control must a borrower have over consent and stored personal data?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What borrower data may an LSP store?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can borrower data be processed outside India, and what must happen afterwards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0023"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Under what conditions can biometric data be collected or stored?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0022"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the privacy policy of an RE and its LSP disclose?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0035"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.5
+      },
+      {
+        "question": "What technology and cybersecurity standards apply to REs and LSPs?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0036"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0036",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0034"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Must short-term or deferred payment credit be reported to Credit Information Companies?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0037"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE report to RBI about its DLAs, and on which portal?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the Chief Compliance Officer certify about the DLAs reported to RBI?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which entities are eligible to provide a DLG to an RE?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.5
+      },
+      {
+        "question": "What must the Board-approved policy on DLG arrangements contain?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What declaration must an RE obtain before entering into or renewing a DLG arrangement?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "For which credit products and loans are DLG arrangements prohibited?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0041"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What terms must the DLG contract include?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0042"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "In what forms can an RE accept a DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0043"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the maximum DLG cover allowed on a loan portfolio?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0044"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0041"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who is responsible for NPA classification when a portfolio has DLG cover?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an invoked DLG amount be reinstated through later recoveries?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How does an RE that provides a DLG treat it for capital purposes?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0046"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0042"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "By when must an RE invoke a DLG, and how long must the agreement remain in force?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0047"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "question": "What must LSPs with DLG arrangements publish, and how often?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0048"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.3333333333333333
+      },
+      {
+        "question": "Which guarantee schemes fall outside the definition of DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0049"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0042"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "Do these Directions apply to EMI programmes on credit cards and debit cards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0050"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0050",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0023",
+          "RBI_DL_2025_0022"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "An LSP offers a DLG to an RE. What eligibility and due diligence conditions apply?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0
+      },
+      {
+        "question": "What grievance and website disclosures must a borrower be able to find on a lending app?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0
+      }
+    ]
+  },
+  "hybrid": {
+    "hit_rate_at_5": 0.9347826086956522,
+    "recall_at_5": 0.9239130434782609,
+    "precision_at_5": 0.19565217391304351,
+    "mrr_at_5": 0.8902173913043478,
+    "per_query": [
+      {
+        "question": "From when do the multi-lender LSP requirements and the DLA reporting requirements take effect?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0023"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "Which categories of entities are covered as Regulated Entities under the digital lending directions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0024"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "How is a Lending Service Provider defined, and which lending functions can it perform?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What qualifies as a Default Loss Guarantee, including implicit guarantees?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0043"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the contract between an RE and an LSP define?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How should an RE monitor an LSP's conduct and the loan portfolios it helps originate?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0034"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Does outsourcing to an LSP reduce the RE's liability for the LSP's actions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an LSP show a borrower when it has arrangements with multiple lenders?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an LSP promote one lender's loan offer over another, and is ranking offers allowed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0044"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an RE increase a borrower's credit limit automatically?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0028"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0032"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which documents must automatically reach the borrower after the loan contract is executed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What details must an RE publish on its website about digital lending?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0032"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE tell a borrower before a recovery agent makes contact?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0032"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can a loan be disbursed into an LSP's account?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who pays the LSP's fees, and can they be collected from the borrower?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0045"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How must cash recovered from a delinquent borrower be treated?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the minimum cooling-off period, and who decides its length?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What charges can apply if a borrower exits a loan during the cooling-off period?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who must appoint a nodal grievance redressal officer, and where must their details appear?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "When can a borrower escalate a digital lending complaint to the RBI Ombudsman?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which mobile phone resources are DLAs barred from accessing?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What control must a borrower have over consent and stored personal data?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What borrower data may an LSP store?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can borrower data be processed outside India, and what must happen afterwards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Under what conditions can biometric data be collected or stored?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0044"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the privacy policy of an RE and its LSP disclose?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0035"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What technology and cybersecurity standards apply to REs and LSPs?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0036"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0036",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Must short-term or deferred payment credit be reported to Credit Information Companies?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0037"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0050",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE report to RBI about its DLAs, and on which portal?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0032"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the Chief Compliance Officer certify about the DLAs reported to RBI?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which entities are eligible to provide a DLG to an RE?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "What must the Board-approved policy on DLG arrangements contain?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0050"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What declaration must an RE obtain before entering into or renewing a DLG arrangement?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0046"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "For which credit products and loans are DLG arrangements prohibited?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0041"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0044"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What terms must the DLG contract include?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0042"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "In what forms can an RE accept a DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0043"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the maximum DLG cover allowed on a loan portfolio?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0044"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0042"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who is responsible for NPA classification when a portfolio has DLG cover?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0048"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an invoked DLG amount be reinstated through later recoveries?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How does an RE that provides a DLG treat it for capital purposes?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0046"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "By when must an RE invoke a DLG, and how long must the agreement remain in force?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0047"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must LSPs with DLG arrangements publish, and how often?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0048"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.25
+      },
+      {
+        "question": "Which guarantee schemes fall outside the definition of DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0049"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0049"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2
+      },
+      {
+        "question": "Do these Directions apply to EMI programmes on credit cards and debit cards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0050"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0050",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0023",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "An LSP offers a DLG to an RE. What eligibility and due diligence conditions apply?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0025"
+        ],
+        "hit_rate": 1,
+        "recall": 0.5,
+        "precision": 0.2,
+        "mrr": 0.5
+      },
+      {
+        "question": "What grievance and website disclosures must a borrower be able to find on a lending app?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0
+      }
+    ]
+  },
+  "hybrid_reranked": {
+    "hit_rate_at_5": 0.9565217391304348,
+    "recall_at_5": 0.9565217391304348,
+    "precision_at_5": 0.20434782608695656,
+    "mrr_at_5": 0.9282608695652175,
+    "per_query": [
+      {
+        "question": "From when do the multi-lender LSP requirements and the DLA reporting requirements take effect?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0023"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "Which categories of entities are covered as Regulated Entities under the digital lending directions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0024"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0023",
+          "RBI_DL_2025_0041"
+        ],
+        "hit_rate": 0,
+        "recall": 0.0,
+        "precision": 0.0,
+        "mrr": 0
+      },
+      {
+        "question": "How is a Lending Service Provider defined, and which lending functions can it perform?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0022"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What qualifies as a Default Loss Guarantee, including implicit guarantees?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0025"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0049",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the contract between an RE and an LSP define?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0039"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How should an RE monitor an LSP's conduct and the loan portfolios it helps originate?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Does outsourcing to an LSP reduce the RE's liability for the LSP's actions?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0026"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an LSP show a borrower when it has arrangements with multiple lenders?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an LSP promote one lender's loan offer over another, and is ranking offers allowed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0027"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an RE increase a borrower's credit limit automatically?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0028"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which documents must automatically reach the borrower after the loan contract is executed?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0031"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What details must an RE publish on its website about digital lending?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0037"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE tell a borrower before a recovery agent makes contact?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can a loan be disbursed into an LSP's account?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who pays the LSP's fees, and can they be collected from the borrower?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0027"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How must cash recovered from a delinquent borrower be treated?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0030"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0030",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0032"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the minimum cooling-off period, and who decides its length?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0034"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What charges can apply if a borrower exits a loan during the cooling-off period?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0031"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0027",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who must appoint a nodal grievance redressal officer, and where must their details appear?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0035"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "When can a borrower escalate a digital lending complaint to the RBI Ombudsman?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0032"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0031",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which mobile phone resources are DLAs barred from accessing?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What control must a borrower have over consent and stored personal data?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0033"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0030"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What borrower data may an LSP store?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can borrower data be processed outside India, and what must happen afterwards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Under what conditions can biometric data be collected or stored?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0034"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the privacy policy of an RE and its LSP disclose?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0035"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0038"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What technology and cybersecurity standards apply to REs and LSPs?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0036"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0036",
+          "RBI_DL_2025_0035",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0034",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Must short-term or deferred payment credit be reported to Credit Information Companies?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0037"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0028",
+          "RBI_DL_2025_0022",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0041"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must an RE report to RBI about its DLAs, and on which portal?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0026"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must the Chief Compliance Officer certify about the DLAs reported to RBI?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which entities are eligible to provide a DLG to an RE?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0046"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.5
+      },
+      {
+        "question": "What must the Board-approved policy on DLG arrangements contain?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0044"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What declaration must an RE obtain before entering into or renewing a DLG arrangement?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0043"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "For which credit products and loans are DLG arrangements prohibited?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0041"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0045"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What terms must the DLG contract include?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0042"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0045"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "In what forms can an RE accept a DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0043"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What is the maximum DLG cover allowed on a loan portfolio?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0044"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0045"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Who is responsible for NPA classification when a portfolio has DLG cover?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0040"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Can an invoked DLG amount be reinstated through later recoveries?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0045"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0051",
+          "RBI_DL_2025_0047"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "How does an RE that provides a DLG treat it for capital purposes?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0046"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0046",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0025"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "By when must an RE invoke a DLG, and how long must the agreement remain in force?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0047"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0047",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0045",
+          "RBI_DL_2025_0042",
+          "RBI_DL_2025_0043"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "What must LSPs with DLG arrangements publish, and how often?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0048"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0050",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0041"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "Which guarantee schemes fall outside the definition of DLG?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0049"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0025",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0043",
+          "RBI_DL_2025_0044",
+          "RBI_DL_2025_0049"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 0.2
+      },
+      {
+        "question": "Do these Directions apply to EMI programmes on credit cards and debit cards?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0050"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0050",
+          "RBI_DL_2025_0041",
+          "RBI_DL_2025_0023",
+          "RBI_DL_2025_0037",
+          "RBI_DL_2025_0022"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.2,
+        "mrr": 1.0
+      },
+      {
+        "question": "An LSP offers a DLG to an RE. What eligibility and due diligence conditions apply?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0039",
+          "RBI_DL_2025_0040",
+          "RBI_DL_2025_0026",
+          "RBI_DL_2025_0048",
+          "RBI_DL_2025_0046"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.4,
+        "mrr": 1.0
+      },
+      {
+        "question": "What grievance and website disclosures must a borrower be able to find on a lending app?",
+        "relevant_clauses": [
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038"
+        ],
+        "retrieved_clauses": [
+          "RBI_DL_2025_0032",
+          "RBI_DL_2025_0038",
+          "RBI_DL_2025_0033",
+          "RBI_DL_2025_0029",
+          "RBI_DL_2025_0051"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "precision": 0.6,
+        "mrr": 1.0
+      }
+    ]
+  }
+}

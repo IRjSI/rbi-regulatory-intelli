@@ -161,17 +161,33 @@ This allows the model to consider whether a provision is in force on the request
 | Workflow orchestration | LangGraph |
 | Interface | Streamlit |
 
+
 ## Evaluation
 
-The project includes separate retrieval and answer evaluation datasets.
+The project includes separate retrieval and answer evaluation benchmarks.
 
 ### Retrieval Evaluation
 
-A 25-question retrieval benchmark evaluates whether the relevant regulatory clauses appear in the retrieved results.
+Evaluated three retrieval configurations on a manually annotated benchmark of **46 regulatory queries**:
 
-Metrics:
-- Hit Rate@5
-- Recall@5
+1. Dense retrieval using BGE-small-en-v1.5.
+2. Hybrid retrieval combining BM25 and dense retrieval using Reciprocal Rank Fusion (RRF).
+3. Hybrid retrieval with cross-encoder reranking.
+
+| Metric | Dense | Hybrid | Hybrid + Reranker |
+|---|---:|---:|---:|
+| Hit Rate@5 | 93.48% | 93.48% | **95.65%** |
+| Recall@5 | 93.48% | 92.39% | **95.65%** |
+| Precision@5 | 20.00% | 19.57% | **20.43%** |
+| MRR@5 | 0.8841 | 0.8902 | **0.9283** |
+
+**Observations:**
+- Hybrid retrieval achieved comparable performance to dense retrieval, with marginally higher MRR but slightly lower recall.
+- Cross-encoder reranking achieved the strongest overall results, improving Hit Rate@5 to 95.65% and MRR@5 to 0.9283.
+- Query-level error analysis identified both candidate-generation misses and ranking failures.
+- Two queries remained unresolved across all three configurations.
+
+Detailed results are stored in `data/evaluation/retrieval_comparison.json`.
 
 ### Answer Evaluation
 
@@ -182,7 +198,7 @@ The evaluation considers:
 - Whether covered points are supported by retrieved context.
 - Citation validity.
 
-An LLM-based evaluator is used for semantic coverage, while citation validity is checked programmatically.
+An LLM-based evaluator assesses semantic coverage, while citation validity is checked programmatically.
 
 **Evaluation limitation:** These metrics measure selected aspects of system performance. They do not establish complete legal or regulatory correctness.
 
@@ -207,6 +223,7 @@ rbi-regulatory-intelli/
 ├── src/
 │   ├── evaluation/
 │   │   ├── answer_metrics.py
+│   │   ├── compare_retrieval.py
 │   │   ├── evaluate_answers.py
 │   │   ├── schemas.py
 │   │   └── __init__.py

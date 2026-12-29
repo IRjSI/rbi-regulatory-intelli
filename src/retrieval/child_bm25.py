@@ -19,7 +19,7 @@ def retrieve_bm25_children(query, top_k=10, filters=None):
     eligible_indices = list(range(len(children)))
 
     if filters:
-        for field, condition in filters.item():
+        for field, condition in filters.items():
             if "$eq" in condition:
                 eligible_indices = [
                     i for i in eligible_indices
